@@ -70,7 +70,7 @@ import VehicleServices from "./pages/dashboardpage/Profiledas/VehicleServices";
 import MyDocumentss from "./pages/dashboardpage/Profiledas/MyDocumentss";
 import MyReviews from "./pages/dashboardpage/MyReviews";
 import WhatsAppButton from "./components/WhatsAppButton";
-import ServiceReminderPopup from "./components/ServiceReminderPopup";
+// import ServiceReminderPopup from "./components/ServiceReminderPopup";
 import NotFound from "./pages/NotFound";
 import AddYourAds from "./components/AddYourAds";
 import RefrigeratedVan from "./Dashboard/DashboardPage/RefrigeratedVan";
@@ -197,7 +197,7 @@ function App() {
           <Route path="*" element={<NotFound/>} />
         </Route>
       </Routes>
-      <ServiceReminderPopup/>
+     
       <WhatsAppButton/>
     </BrowserRouter>
   );

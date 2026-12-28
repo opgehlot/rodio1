@@ -3833,13 +3833,13 @@ export function PlanSelection() {
       key: "6months",
       name: "6 Months",
       originalPrice: 1350,
-      price: 999,
+      price: 199,
       duration: "6 months",
       perMonthText: "₹166/month",
-      benefit: "26% benefit",
+      benefit: "85% benefit",
       features: [
       
-         " daily transport leads",
+        " daily transport leads",
         "Unlimited Booking",
         "Priority Support 24/7",
         "Top Directory Listing",
@@ -3849,24 +3849,24 @@ export function PlanSelection() {
       ],
     },
 
-    {
-      key: "1year",
-      name: "1 Year",
-      originalPrice: 2700,
-      price: 1599,
-      duration: "1 year",
-      perMonthText: "₹133/month",
-      benefit: "41% benefit",
-      features: [
-          " Unlimited  transport leads",
-        "Unlimited Booking",
-        "Priority Support 24/7",
-        "Top Directory Listing",
-        "Verified Badge on Profile",
-        "Direct Client Connect",
-        "Complete Business Profile",
-      ],
-    },
+    // {
+    //   key: "1year",
+    //   name: "1 Year",
+    //   originalPrice: 2700,
+    //   price: 1599,
+    //   duration: "1 year",
+    //   perMonthText: "₹133/month",
+    //   benefit: "41% benefit",
+    //   features: [
+    //       " Unlimited  transport leads",
+    //     "Unlimited Booking",
+    //     "Priority Support 24/7",
+    //     "Top Directory Listing",
+    //     "Verified Badge on Profile",
+    //     "Direct Client Connect",
+    //     "Complete Business Profile",
+    //   ],
+    // },
   ];
 
   // =====================================================
@@ -4374,7 +4374,8 @@ export function PlanSelection() {
             PLANS (Centered & Spacious 2 Cards Layout)
         ================================================= */}
 
-        <div className="grid grid-cols-1 md:grid-cols-2 gap-5 justify-center items-stretch max-w-3xl mx-auto">
+        {/* <div className="grid grid-cols-1 md:grid-cols-2 gap-5 justify-center items-stretch max-w-3xl mx-auto"> */}
+        <div className="grid grid-cols-1 place-items-center max-w-md mx-auto">
 
           {plans.map((p) => {
             const isSelected = selectedPlanKey === p.key;
