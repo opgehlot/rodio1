@@ -28,22 +28,24 @@ const DownloadApp = () => {
           <div className="mt-9 flex flex-col items-center justify-center gap-4 sm:flex-row lg:justify-start">
             
             {/* Google Play */}
-            <a
-              href="https://rodiotradelink.com/download/Rodio.apk"
-              className="group flex w-full max-w-[220px] items-center gap-3 rounded-xl bg-[#2D52D8] px-5 py-4 text-white shadow-lg shadow-blue-200 transition-all duration-300 hover:-translate-y-1 hover:bg-[#2445bb] hover:shadow-xl sm:w-auto"
-            >
-              <span className="text-2xl leading-none">▶</span>
+           {/* Google Play */}
+<a
+  href="https://play.google.com/store/apps/details?id=com.rodioapp&hl=hi"
+  target="_blank"
+  rel="noopener noreferrer"
+  className="group flex w-full max-w-[220px] items-center gap-3 rounded-xl bg-[#2D52D8] px-5 py-4 text-white shadow-lg shadow-blue-200 transition-all duration-300 hover:-translate-y-1 hover:bg-[#2445bb] hover:shadow-xl sm:w-auto"
+>
+  <span className="text-2xl leading-none">▶</span>
 
-              <div className="flex flex-col text-left">
-                <span className="text-[11px] font-medium uppercase tracking-wider text-blue-100">
-                   Click to
-                </span>
-                <span className="text-base font-bold leading-tight">
-                 Download Radio App
-                </span>
-              </div>
-            </a>
-
+  <div className="flex flex-col text-left">
+    <span className="text-[11px] font-medium uppercase tracking-wider text-blue-100">
+      Click to
+    </span>
+    <span className="text-base font-bold leading-tight">
+      Download Rodio App
+    </span>
+  </div>
+</a>
             {/* App Store */}
             {/* <a
               href="#"
